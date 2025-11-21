@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>اكتشف الأردن - ديما قشوع</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- الهيدر -->
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <h1 class="nav-logo">اكتشف الأردن</h1>
+                <ul class="nav-menu">
+                    <li><a href="#home">الرئيسية</a></li>
+                    <li><a href="#tourism">أنواع السياحة</a></li>
+                    <li><a href="#food">المأكولات</a></li>
+                    <li><a href="#places">الأماكن</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- القسم الرئيسي -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>اكتشف الأردن: بوابتك لعبور الزمن وجمال الطبيعة</h1>
+            <p>ادخل إلى عالم يتجاوز الزمان والمكان، حيث تتلاقى روعة التاريخ وجمال الطبيعة في الأردن</p>
+            <button class="cta-button">ابدأ الرحلة</button>
+        </div>
+    </section>
+
+    <!-- السياحة الاستجمامية -->
+    <section id="recreational" class="section">
+        <div class="container">
+            <h2>السياحة الاستجمامية في الأردن</h2>
+            <div class="cards">
+                <div class="card">
+                    <h3>البحر الميت</h3>
+                    <p>تجربة فريدة على أخفض بقعة على وجه الأرض، حيث يمكنك الطفو بسهولة والاستمتاع بطين البحر الغني بالمعادن</p>
+                </div>
+                <div class="card">
+                    <h3>حمامات ماعين</h3>
+                    <p>استمتع بجمال شلالات المياه الساخنة المتدفقة من الجبال، ودع بخارها الغني بالمعادن يداعب بشرتك</p>
+                </div>
+                <div class="card">
+                    <h3>محمية ضانا</h3>
+                    <p>استكشف جمال المحمية الطبيعية الخلاب، وأقم في النزل البيئية التي توفر إطلالات بانورامية على الوديان</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- السياحة العلاجية -->
+    <section id="medical" class="section bg-light">
+        <div class="container">
+            <h2>السياحة العلاجية في الأردن</h2>
+            <div class="features">
+                <div class="feature">
+                    <h4>البحر الميت: مركز العلاج الطبيعي</h4>
+                    <ul>
+                        <li>طين البحر الغني بالمعادن لعلاج الأمراض الجلدية والمفاصل</li>
+                        <li>مياه البحر المالحة لتخفيف آلام الروماتيزم والصدفية</li>
+                        <li>مناخ جاف ونقي يعالج مشاكل الجهاز التنفسي</li>
+                    </ul>
+                </div>
+                <div class="feature">
+                    <h4>ينابيع حمامات عفرا والبربيطة</h4>
+                    <ul>
+                        <li>مياه غنية بالكبريت ومعادن أخرى لعلاج الأمراض الجلدية والعضلية</li>
+                        <li>مناظر طبيعية خلابة تحيط بالينابيع تزيد من تأثير الاسترخاء</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- المأكولات -->
+    <section id="food" class="section">
+        <div class="container">
+            <h2>أشهر الأكلات الأردنية</h2>
+            <div class="food-grid">
+                <div class="food-item">
+                    <h3>المنسف</h3>
+                    <p>طبق الأرز واللحم المطبوخ في الجميد، رمز الكرم والضيافة الأردنية</p>
+                </div>
+                <div class="food-item">
+                    <h3>المقلوبة</h3>
+                    <p>أرز مع الخضار واللحم أو الدجاج، يُطهى في قدر ثم يُقلب رأسًا على عقب</p>
+                </div>
+                <div class="food-item">
+                    <h3>القدرة الخليلية</h3>
+                    <p>أرز مطبوخ باللحم أو الدجاج والحمص مع البهارات، وجبة دسمة وشهية</p>
+                </div>
+                <div class="food-item">
+                    <h3>الزرب</h3>
+                    <p>لحم يُطهى ببطء في حفرة تحت الأرض مع الأرز والخضروات، نكهة فريدة</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- الأماكن السياحية -->
+    <section id="places" class="section bg-light">
+        <div class="container">
+            <h2>أماكن سياحية وأثرية مشهورة</h2>
+            <div class="places-grid">
+                <div class="place">
+                    <h3>البتراء</h3>
+                    <p>مدينة نبطية منحوتة في الصخر، تُعد واحدة من عجائب الدنيا السبع الجديدة</p>
+                </div>
+                <div class="place">
+                    <h3>جرش</h3>
+                    <p>من أجمل المدن الرومانية المحافظ عليها في العالم، تضم مسارح وساحات ومعابد</p>
+                </div>
+                <div class="place">
+                    <h3>قلعة عجلون</h3>
+                    <p>قلعة إسلامية قديمة تقع على قمة جبل، توفر إطلالات بانورامية خلابة</p>
+                </div>
+                <div class="place">
+                    <h3>وادي رم</h3>
+                    <p>صحراء بكر بجمالها الآسر، تشتهر بتكويناتها الصخرية الفريدة</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- الفوتر -->
+    <footer>
+        <div class="container">
+            <p>تصميم وإعداد: ديما قشوع</p>
+            <p>اكتشف الأردن - بوابة إلى تاريخ عريق وطبيعة ساحرة</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
